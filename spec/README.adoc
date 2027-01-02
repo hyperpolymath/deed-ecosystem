@@ -16,11 +16,16 @@ inputs. The stale "TOML-like key-value" wording is superseded for DEED.
 == Canonical upstream
 
 * Repository: `hyperpolymath/standards`
-* Path: `deed/spec/DEED-GRAMMAR-SPEC.adoc` — the proposed grammar (syntax,
-  semantics, typechecking), v0.1.0. Companion ABNF at `deed/spec/abnf/deed.abnf`.
-* Status: landing in https://github.com/hyperpolymath/standards/pull/752[standards#752].
-  Until that merges this path does not yet exist on `main`; the pin below is
-  deliberately left unset rather than pointed at a stale commit.
+* Path: `1-formats/deed/spec/DEED-GRAMMAR-SPEC.adoc` — the proposed grammar
+  (syntax, semantics, typechecking), v0.1.0. Companion ABNF at
+  `1-formats/deed/spec/abnf/deed.abnf`.
+* Status: merged in https://github.com/hyperpolymath/standards/pull/752[standards#752]
+  on 2026-09-12.
+* Pin: `5813f8b69f9d77f8ce8a26885e1336ed3b8f0b3e` — both paths above were
+  verified to exist in `hyperpolymath/standards` at this commit on
+  2027-01-02. Re-run `spec/check-upstream-paths.sh` after changing the pin
+  or either path; it fails if a named path does not exist upstream at the
+  pinned commit.
 
 == Why the previous pin was stale
 
